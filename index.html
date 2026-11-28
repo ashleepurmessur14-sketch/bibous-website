@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Little Universe ❤️</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+  min-height: 100vh;
+
+  background: #05000d;
+
+  color: white;
+
+  font-family: monospace;
+
+  text-align: center;
+
+  overflow-x: hidden;
+
+}
+
+button {
+
+  font-family: monospac
+</p>
+
+  <button onclick="showMain()">← Back</button>
+
+</section>
+
+<script>
+
+function hideAll() {
+
+  document.querySelectorAll(".screen").forEach(section => {
+
+    section.classList.add("hidden");
+
+  });
+
+}
+
+function sayYes() {
+
+  hideAll();
+
+  document.getElementById("welcome").classList.remove("hidden");
+
+}
+
+function showMain() {
+
+  hideAll();
+
+  document.getElementById("main").classList.remove("hidden");
+
+}
+
+function showSection(id) {
+</body>
+</html>
