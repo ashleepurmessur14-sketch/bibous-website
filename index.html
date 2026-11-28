@@ -39,7 +39,6 @@ body {
 button {
 
   font-family: monospac
-</p>
 
   <button onclick="showMain()">← Back</button>
 
@@ -74,5 +73,9 @@ function showMain() {
 }
 
 function showSection(id) {
+hideAll();
+document.getElementById(id).classList.remove("hidden");
+}
+</script>
 </body>
 </html>
